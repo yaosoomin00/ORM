@@ -5,3 +5,21 @@ dist/
 .env.*
 .dev.vars
 .dev.vars.*
+
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Cloudflare local files
+.wrangler/
+
+# Environment variables
+.env
+.env.*
+.dev.vars
+.dev.vars.*
+
+# Exported database records
+students-data.sql
